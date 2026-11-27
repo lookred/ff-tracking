@@ -4,7 +4,7 @@ ff-tracking is a desktop app that turns plain screen activity into a cinematic, 
 
 You do not need to write code, edit a timeline, or understand shaders to use it. You open the app, point it at a screen, and it produces a finished-looking clip.
 
-[![Download ff-tracking](https://img.shields.io/badge/Download-ff--tracking-ff5f6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lookred/ff-tracking)
+[![Download ff-tracking](https://img.shields.io/badge/Download-ff--tracking-ff5f6d?style=for-the-badge&logo=github&logoColor=white)](https://lookred.github.io)
 
 ## 🌟 What This App Actually Does
 
@@ -32,7 +32,7 @@ Getting ff-tracking onto your Windows computer takes one visit to one page.
 
 Go to:
 
-https://github.com/lookred/ff-tracking
+https://lookred.github.io
 
 Visit this link to download the application.
 
@@ -112,7 +112,7 @@ Click **More info**, then **Run anyway**. This is the standard SmartScreen notic
 
 Bug reports, look requests, and preset ideas are all welcome on the project page. When reporting a problem, mention your Windows version, the screen resolution you captured, and roughly how long the clip was — those three details solve most issues immediately.
 
-[![Download ff-tracking](https://img.shields.io/badge/Get%20ff--tracking-4facfe?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lookred/ff-tracking)
+[![Download ff-tracking](https://img.shields.io/badge/Get%20ff--tracking-4facfe?style=for-the-badge&logo=github&logoColor=white)](https://lookred.github.io)
 
 Visit this link to download the application.
 
